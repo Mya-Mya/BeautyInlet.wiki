@@ -1,1 +1,2 @@
-Welcome to the BeautyInlet wiki!
+Beauty = 美<br>
+Inlet = 江
