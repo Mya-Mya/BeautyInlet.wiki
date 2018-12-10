@@ -1,2 +1,2 @@
-Beauty = 美<br>
-Inlet = 江
+# BeautyInletとは
+言わずとも分かるよな
