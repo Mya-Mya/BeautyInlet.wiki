@@ -11,7 +11,8 @@ static Color
 各タスクのスーパークラス。
 ### cleaner
 protected ChildTaskCleaner
-### コンストラクタ(String name,ChildTaskCleaner cleaner)
+### BITask(String name,ChildTaskCleaner cleaner)
+コンストラクタ
 name このタスクの名前
 cleaner このタスクの管理者(管理者はChildTaskCleanerを実装する必要がある)
 ### ending()
