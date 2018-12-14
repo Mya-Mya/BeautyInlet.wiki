@@ -3,9 +3,16 @@
 ### Base
 static Color
 ### Assort
-
+static Color
 ### Accent
+static Color
 
-## BITask 
+## BITask
 各タスクのスーパークラス。
-### コンストラクタ
+### cleaner
+protected ChildTaskCleaner
+### コンストラクタ(String name,ChildTaskCleaner cleaner)
+name このタスクの名前
+cleaner このタスクの管理者(管理者はChildTaskCleanerを実装する必要がある)
+### ending()
+タスクが終了する時に呼び出される。
